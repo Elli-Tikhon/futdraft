@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Подбор состава</title>
+  <link rel="icon" href="./assets/web-icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <div class="title-row">
+        <h1>Подбор состава</h1>
+        <span id="formation-name" class="formation-name"></span>
+      </div>
+      <div id="stats">
+        <div class="stat"><span class="label">Рейтинг</span><span id="rating">-</span></div>
+        <div class="stat"><span class="label">Сыгранность</span><span id="chemistry">-</span></div>
+        <button id="reset-btn">🔄 Новый драфт</button>
+      </div>
+    </header>
+    <main>
+      <div id="field">
+        <svg class="pitch-markings" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <path d="M 36 0 A 14 14 0 0 0 64 0" class="pitch-line"/>
+          <line x1="0" y1="1.8" x2="100" y2="1.8" class="pitch-line"/>
+          <circle cx="50" cy="1.8" r="0.7" class="pitch-fill"/>
+          <rect x="16" y="82" width="68" height="18" class="pitch-line"/>
+          <rect x="34" y="93" width="32" height="7" class="pitch-line"/>
+          <circle cx="50" cy="88" r="0.7" class="pitch-fill"/>
+          <path d="M 42 82 A 10 10 0 0 1 58 82" class="pitch-line"/>
+        </svg>
+      </div>
+      <aside id="panel">
+        <h2 id="panel-title"></h2>
+        <div id="candidates"></div>
+      </aside>
+    </main>
+  </div>
+  <script src="players.js"></script>
+  <script src="formations.js"></script>
+  <script src="logos.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
